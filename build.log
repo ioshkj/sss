@@ -1,10 +1,10 @@
   sub                                            +11
   sub                                            +54
-  nodes.txt                                      +33
-  cfmem.txt                                      +28
+  nodes.txt                                      +32
+  cfmem.txt                                      +26
   base64.txt                                     +8
-  v2ray.txt                                      +6
-  v2ray-2.txt                                    +28
+  v2ray.txt                                      +7
+  v2ray-2.txt                                    +58
   v2ray                                          +151
   sub.yaml                                       +0
   mihomo.yaml                                    +11
@@ -12,616 +12,623 @@
   clash.yaml                                     +21
   sub                                            +0
   sb.sh                                          +136
-  list.txt                                       +373
+  list.txt                                       +374
+  clash.yaml                                     +18
   v.txt                                          +402
   clash.config.yaml                              跳过（2859 条，超过 2500）
   list.txt                                       +38
   clashmeta.txt                                  +357
   All_Configs_Sub.txt                            跳过（8494 条，超过 2500）
-  clash                                          +18
-  clash-meta-2.yaml                              +27
-  all.txt                                        +2330
+  clash-meta-2.yaml                              +63
+  all.txt                                        +1446
   all.yaml                                       +0
-  SSTime                                         +276
-  top100.txt                                     +75
+  SSTime                                         +273
+  top100.txt                                     +92
   clash.yml                                      +9
   all_sub.txt                                    跳过（4001 条，超过 2500）
   v2                                             +201
   end-gfw-free                                   +6
-  ss.txt                                         +1511
+  ss.txt                                         +1493
   nodes.txt                                      +0
-  Z.txt                                          +84
+  Z.txt                                          +30
   alive-fast                                     +18
-  sub.txt                                        跳过（5185 条，超过 2500）
-  clash.yaml                                     +124
+  sub.txt                                        跳过（5187 条，超过 2500）
+  clash.yaml                                     +123
   proxies.txt                                    +570
-  sub.txt                                        +4
   vless                                          +522
   clash_sub.yaml                                 +271
+  mixed                                          跳过（8116 条，超过 2500）
   All-DukeMehdi-Configs.txt                      跳过（7900 条，超过 2500）
-  mix.txt                                        +296
-  v2ray-20261204.txt                             +23
+  mix.txt                                        +297
+  v2ray-20261204.txt                             +74
   sub.txt                                        +199
-  AllConfigsSub.txt                              +216
-  subscription-1.txt                             +83
+  AllConfigsSub.txt                              +217
+  subscription-1.txt                             +82
   port_80.txt                                    +403
   mix.txt                                        +1289
-  all_servers.txt                                +474
+  all_servers.txt                                +222
   vless.txt                                      +0
   mix-base64.txt                                 跳过（10000 条，超过 2500）
-  clash.yaml                                     +591
+  clash.yaml                                     +593
   all.txt                                        跳过（3547 条，超过 2500）
-抓取 11277 条
-去重后目标类型 567 条
+抓取 10197 条
+去重后目标类型 574 条
 开始测试，6 并发…
-    1/567                      vmess   cf=-      dl=-      X
-    2/567 🇭🇰HK香港丨yoyapai.com\r trojan  cf=-      dl=-      X
-    3/567 🇨🇳 TW台湾(mibei77.com  ss      cf=260    dl=110    OK
-    4/567 HK - zhuhai.uk       socks5  cf=541    dl=75     OK
-    5/567 HK - zhuhai.uk 02    vless   cf=-      dl=-      X
-    6/567 TH - zhuhai.uk       socks5  cf=1179   dl=46     OK
-    7/567 VN - zhuhai.uk       socks5  cf=1134   dl=46     OK
-    8/567 TH - zhuhai.uk 02    socks5  cf=1165   dl=47     OK
-    9/567 SG - zhuhai.uk       socks5  cf=811    dl=60     OK
-   10/567 SG - zhuhai.uk 02    vless   cf=-      dl=-      X
-   11/567 🇭🇰 香港 | HKG          vless   cf=546    dl=12     OK
-   12/567 🇯🇵 日本 | JPN          ss      cf=279    dl=119    OK
-   13/567 🇰🇷 韩国 | KOR          hysteria2 cf=-      dl=-      X
-   14/567 🇸🇬 新加坡 | SGP         hysteria2 cf=-      dl=-      X
-   15/567 🇸🇬 新加坡 | SGP         trojan  cf=599    dl=63     OK
-   16/567 🇭🇰 机场推荐:dafei.de 香港  vless   cf=-      dl=-      X
-   17/567 🇭🇰 机场推荐:dafei.de 香港  vless   cf=-      dl=-      X
-   18/567 🇭🇰 机场推荐:dafei.de 香港  hysteria2 cf=-      dl=-      X
-   19/567 🇸🇬 机场推荐:dafei.de 新加坡 vless   cf=-      dl=-      X
-   20/567 🇸🇬 机场推荐:dafei.de 新加坡 vless   cf=599    dl=68     OK
-   21/567 🇭🇰 香港 01             hysteria2 cf=-      dl=-      X
-   22/567 🇭🇰 香港 02             vless   cf=-      dl=-      X
-   23/567 🇭🇰 香港 03             hysteria2 cf=-      dl=-      X
-   24/567 🇯🇵 日本 01             hysteria2 cf=-      dl=-      X
-   25/567 🇯🇵 日本 02             vless   cf=-      dl=-      X
-   26/567 🇯🇵 日本 03             ss      cf=-      dl=-      X
-   27/567 @ConfigV2RayNG 🇭🇰    hysteria2 cf=-      dl=-      X
-   28/567 🇸🇬214601 | ⚡️Telegra hysteria2 cf=-      dl=-      X
-   29/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   30/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   31/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   32/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   33/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   34/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   35/567 🇭🇰[www.v2nodes.com]  vless   cf=-      dl=-      X
-   36/567 🇮🇳[www.v2nodes.com]  vless   cf=-      dl=-      X
-   37/567 🇯🇵[www.v2nodes.com]  vless   cf=-      dl=-      X
-   38/567 🇯🇵[www.v2nodes.com]  vless   cf=-      dl=-      X
-   39/567 🇰🇷[www.v2nodes.com]  vless   cf=505    dl=72     OK
-   40/567 🇰🇷[www.v2nodes.com]  vless   cf=-      dl=-      X
-   41/567 🇻🇳[www.v2nodes.com]  vless   cf=-      dl=-      X
-   42/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   43/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   44/567 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
-   45/567 🇻🇳[www.v2nodes.com]  vless   cf=784    dl=57     OK
-   46/567 🇯🇵[www.v2nodes.com]  ss      cf=279    dl=4      OK
-   47/567 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
-   48/567 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
-   49/567 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
-   50/567 🇸🇬[www.v2nodes.com]  ss      cf=399    dl=81     OK
-   51/567 🇸🇬[www.v2nodes.com]  ss      cf=399    dl=82     OK
-   52/567 🇸🇬[www.v2nodes.com]  ss      cf=403    dl=83     OK
-   53/567 🇲🇾[www.v2nodes.com]  trojan  cf=624    dl=-      X
-   54/567 日本3|@ripaojiedian    vless   cf=-      dl=-      X
-   55/567 香港1|@ripaojiedian    vless   cf=-      dl=-      X
-   56/567 香港3|@ripaojiedian    vless   cf=-      dl=-      X
-   57/567 日本|@ripaojiedian     vless   cf=-      dl=-      X
-   58/567 日本1|@ripaojiedian    vless   cf=-      dl=-      X
-   59/567 日本2|@ripaojiedian    vless   cf=-      dl=-      X
-   60/567 日本4|@ripaojiedian    vless   cf=-      dl=-      X
-   61/567 韩国|@ripaojiedian     vless   cf=-      dl=-      X
-   62/567 新加坡|@ripaojiedian    vless   cf=-      dl=-      X
-   63/567 台湾4|@ripaojiedian    vless   cf=-      dl=-      X
-   64/567 🇩🇪DE_5|2.3MB/s       vless   cf=-      dl=-      X
-   65/567 🇭🇰 香港 | HKG #2       vless   cf=-      dl=-      X
-   66/567 🇭🇰 香港 | HKG #4       vless   cf=-      dl=-      X
-   67/567 🇮🇳 印度 | IND #1       trojan  cf=-      dl=-      X
-   68/567 🇰🇷 韩国 | KOR #1       vless   cf=-      dl=-      X
-   69/567 🇸🇬 新加坡 | SGP #1      vless   cf=-      dl=-      X
-   70/567 🇸🇬 新加坡 | SGP #2      hysteria2 cf=-      dl=-      X
-   71/567 🇮🇳_印度                vless   cf=990    dl=14     OK
-   72/567 🇸🇬_新加坡 (4)           vless   cf=-      dl=-      X
-   73/567 🇯🇵_日本                vless   cf=-      dl=-      X
-   74/567 🇮🇳_印度 (4)            vless   cf=1022   dl=13     OK
-   75/567 🇯🇵_日本 (5)            vless   cf=646    dl=8      OK
-   76/567 🇸🇬_新加坡 (7)           vless   cf=1106   dl=14     OK
-   77/567 🇯🇵_日本 (9)            vless   cf=700    dl=23     OK
-   78/567 🇮🇳_印度 (7)            vless   cf=1000   dl=16     OK
-   79/567 🇯🇵_日本 (10)           vless   cf=768    dl=8      OK
-   80/567 🇯🇵_日本 (13)           vless   cf=652    dl=5      OK
-   81/567 🇸🇬_新加坡               vless   cf=598    dl=56     OK
-   82/567 🇸🇬_新加坡 (2)           vless   cf=772    dl=65     OK
-   83/567 🇹🇼_台湾 (8)            vless   cf=-      dl=-      X
-   84/567 🇭🇰_香港 (4)            vless   cf=753    dl=17     OK
-   85/567 🇸🇬_新加坡 (5)           vless   cf=609    dl=73     OK
-   86/567 🇯🇵_日本 (2)            vless   cf=-      dl=-      X
-   87/567 🇰🇷_韩国 (4)            vless   cf=699    dl=21     OK
-   88/567 🇦🇺_澳大利亚 (2)          vless   cf=-      dl=-      X
-   89/567 🇸🇬_新加坡 (8)           vless   cf=603    dl=70     OK
-   90/567 🇮🇳_印度 (5)            vless   cf=-      dl=-      X
-   91/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-   92/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-   93/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-   94/567 🇯🇵JP日本節點丨yoyapai.com vless   cf=-      dl=-      X
-   95/567 🇯🇵JP日本節點丨yoyapai.com vless   cf=-      dl=-      X
-   96/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-   97/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-   98/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-   99/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-  100/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-  101/567 🇯🇵JP日本丨yoyapai.com   vless   cf=-      dl=-      X
-  102/567 🇹🇭TH泰國丨yoyapai.com   vless   cf=-      dl=-      X
-  103/567 🇹🇭 Thailand泰国丨yoyapa vless   cf=-      dl=-      X
-  104/567 🇯🇵JP日本丨yoyapai.com   vless   cf=-      dl=-      X
-  105/567 🇯🇵JP日本丨yoyapai.com   vless   cf=-      dl=-      X
-  106/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-  107/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-  108/567 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
-  109/567 🇹🇭TH泰國丨yoyapai.com   vless   cf=-      dl=-      X
-  110/567 JP日本丨yoyapai.com     vless   cf=-      dl=-      X
-  111/567 🇰🇷KR韩国丨yoyapai.com   vless   cf=-      dl=-      X
-  112/567 🇮🇳IN印度丨yoyapai.com   vless   cf=-      dl=-      X
-  113/567 🇹🇼TW臺灣丨yoyapai.com   vless   cf=-      dl=-      X
-  114/567 🇰🇷KR韩國丨yoyapai.com   vless   cf=-      dl=-      X
-  115/567 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
-  116/567 🇸🇬SG新加坡丨yoyapai.com  vless   cf=-      dl=-      X
-  117/567 🇻🇳VN越南丨yoyapai.com   vless   cf=-      dl=-      X
-  118/567 🇸🇬SG新加坡丨yoyapai.com  vless   cf=-      dl=-      X
-  119/567 🇦🇪AE阿联酋丨yoyapai.com  vless   cf=-      dl=-      X
-  120/567 TW台湾(mibei77.com 米贝节 vless   cf=-      dl=-      X
-  121/567 SG新加坡(mibei77.com 米贝 vless   cf=-      dl=-      X
-  122/567 HK香港(mibei77.com 米贝节 vless   cf=-      dl=-      X
-  123/567 HK香港(mibei77.com 米贝节 vless   cf=-      dl=-      X
-  124/567 HK香港(mibei77.com 米贝节 vless   cf=-      dl=-      X
-  125/567 🇭🇰HK_1|243KB/s|A004- hysteria2 cf=-      dl=-      X
-  126/567 🇸🇬SG_1|85KB/s|M003-2 vless   cf=-      dl=-      X
-  127/567 🇯🇵JP_1|66KB/s|B006-2 ss      cf=278    dl=72     OK
-  128/567 🇸🇬_SG_新加坡_IPV4       vless   cf=-      dl=-      X
-  129/567 Rose | 🇭🇰 HK | HYSTE hysteria2 cf=-      dl=-      X
-  130/567 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
-  131/567 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
-  132/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=12     OK
-  133/567 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
-  134/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=114    OK
-  135/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=107    OK
-  136/567 Rose | 🇯🇵 JP | SS |  ss      cf=290    dl=109    OK
-  137/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=4      OK
-  138/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=112    OK
-  139/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=25     OK
-  140/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=113    OK
-  141/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=82     OK
-  142/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=6      OK
-  143/567 Rose | 🇯🇵 JP | SS |  ss      cf=278    dl=11     OK
-  144/567 Rose | 🇯🇵 JP | SS |  ss      cf=824    dl=-      X
-  145/567 Rose | 🇯🇵 JP | SS |  ss      cf=275    dl=116    OK
-  146/567 Rose | 🇯🇵 JP | SS |  ss      cf=274    dl=91     OK
-  147/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=64     OK
-  148/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=15     OK
-  149/567 Rose | 🇯🇵 JP | SS |  ss      cf=292    dl=102    OK
-  150/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=112    OK
-  151/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=9      OK
-  152/567 Rose | 🇯🇵 JP | SS |  ss      cf=290    dl=109    OK
-  153/567 Rose | 🇯🇵 JP | SS |  ss      cf=276    dl=54     OK
-  154/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=7      OK
-  155/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=110    OK
-  156/567 Rose | 🇯🇵 JP | SS |  ss      cf=288    dl=110    OK
-  157/567 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
-  158/567 Rose | 🇯🇵 JP | SS |  ss      cf=288    dl=11     OK
-  159/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=16     OK
-  160/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=111    OK
-  161/567 Rose | 🇯🇵 JP | SS |  ss      cf=289    dl=112    OK
-  162/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=52     OK
-  163/567 Rose | 🇮🇳 IN | SS |  ss      cf=435    dl=28     OK
-  164/567 Rose | 🇸🇬 SG | SS |  ss      cf=406    dl=78     OK
-  165/567 Rose | 🇯🇵 JP | SS |  ss      cf=275    dl=112    OK
-  166/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=110    OK
-  167/567 Rose | 🇯🇵 JP | SS |  ss      cf=290    dl=11     OK
-  168/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=114    OK
-  169/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=85     OK
-  170/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=6      OK
-  171/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=108    OK
-  172/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=114    OK
-  173/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=43     OK
-  174/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=24     OK
-  175/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=114    OK
-  176/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=115    OK
-  177/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=113    OK
-  178/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=59     OK
-  179/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=106    OK
-  180/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=85     OK
-  181/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=70     OK
-  182/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=4      OK
-  183/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=113    OK
-  184/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=11     OK
-  185/567 Rose | 🇯🇵 JP | SS |  ss      cf=272    dl=112    OK
-  186/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=112    OK
-  187/567 Rose | 🇭🇰 HK | SS |  ss      cf=377    dl=38     OK
-  188/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=73     OK
-  189/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=11     OK
-  190/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=6      OK
-  191/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=6      OK
-  192/567 Rose | 🇯🇵 JP | SS |  ss      cf=282    dl=5      OK
-  193/567 Rose | 🇯🇵 JP | SS |  ss      cf=290    dl=54     OK
-  194/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=113    OK
-  195/567 Rose | 🇯🇵 JP | SS |  ss      cf=279    dl=15     OK
-  196/567 Rose | 🇯🇵 JP | SS |  ss      cf=283    dl=27     OK
-  197/567 Rose | 🇲🇾 MY | SS |  ss      cf=-      dl=-      X
-  198/567 Rose | 🇵🇭 PH | SS |  ss      cf=494    dl=67     OK
-  199/567 Rose | 🇯🇵 JP | SS |  ss      cf=284    dl=113    OK
-  200/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=114    OK
-  201/567 Rose | 🇯🇵 JP | SS |  ss      cf=281    dl=113    OK
-  202/567 Rose | 🇯🇵 JP | SS |  ss      cf=286    dl=6      OK
-  203/567 Rose | 🇯🇵 JP | SS |  ss      cf=280    dl=12     OK
-  204/567 Rose | 🇯🇵 JP | SS |  ss      cf=780    dl=45     OK
-  205/567 Rose | 🇯🇵 JP | SS |  ss      cf=758    dl=30     OK
-  206/567 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
-  207/567 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
-  208/567 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
-  209/567 Rose | 🇰🇷 KR | SS |  ss      cf=374    dl=51     OK
-  210/567 Rose | 🇰🇷 KR | SS |  ss      cf=-      dl=-      X
-  211/567                      vmess   cf=-      dl=-      X
-  212/567                      vmess   cf=-      dl=-      X
-  213/567                      vmess   cf=-      dl=-      X
-  214/567                      vmess   cf=-      dl=-      X
-  215/567 🔥Join+Telegram:@Fara ss      cf=-      dl=-      X
-  216/567 🇸🇬SG_7|608KB/s|A004- vless   cf=751    dl=53     OK
-  217/567 🇰🇷KR_1|216KB/s|M003- hysteria2 cf=-      dl=-      X
-  218/567 🇭🇰HK_2|152KB/s|A004- hysteria2 cf=-      dl=-      X
-  219/567 🇸🇬SG_2|156KB/s|A004- ss      cf=402    dl=65     OK
-  220/567 🇭🇰HK_5|312KB/s|M003- hysteria2 cf=-      dl=-      X
-  221/567 🇹🇼TW_3|216KB/s|A004- hysteria2 cf=-      dl=-      X
-  222/567 🇭🇰HK_3|651KB/s|M003- hysteria2 cf=-      dl=-      X
-  223/567 🇸🇬SG_4|109KB/s|M003- hysteria2 cf=-      dl=-      X
-  224/567 🇸🇬SG_6|100KB/s|A004- vless   cf=747    dl=56     OK
-  225/567 🇭🇰HK_4|216KB/s|M003- hysteria2 cf=-      dl=-      X
-  226/567 🇹🇼TW_4|214KB/s|A004- hysteria2 cf=-      dl=-      X
-  227/567 🇸🇬SG_5|248KB/s|A004- vless   cf=711    dl=56     OK
-  228/567 🇹🇼TW_2|209KB/s|A004- hysteria2 cf=-      dl=-      X
-  229/567 🇭🇰HK_6|214KB/s|M003- hysteria2 cf=-      dl=-      X
-  230/567 🇯🇵 JP · Tokyo · Shad ss      cf=288    dl=111    OK
-  231/567 🇯🇵 JP · Tokyo · Shad ss      cf=279    dl=28     OK
-  232/567 🇯🇵 JP · Tokyo · Shad ss      cf=279    dl=30     OK
-  233/567 🇯🇵 JP · Tokyo · Shad ss      cf=281    dl=112    OK
-  234/567 🇯🇵 JP · Tokyo · Shad ss      cf=279    dl=112    OK
-  235/567 🇸🇬 SG · Singapore ·  ss      cf=490    dl=39     OK
-  236/567                      vmess   cf=1096   dl=52     OK
-  237/567 🇯🇵 JP 1              hysteria2 cf=-      dl=-      X
-  238/567 🇯🇵 JP 2              hysteria2 cf=-      dl=-      X
-  239/567 🇯🇵 JP 7              hysteria2 cf=-      dl=-      X
-  240/567 🇯🇵 JP 10             hysteria2 cf=144    dl=4      OK
-  241/567 🇭🇰 HK 1              hysteria2 cf=-      dl=-      X
-  242/567 🇭🇰 HK 2              hysteria2 cf=-      dl=-      X
-  243/567 🇭🇰 HK 3              hysteria2 cf=-      dl=-      X
-  244/567 🇭🇰 HK 4              hysteria2 cf=-      dl=-      X
-  245/567 🇭🇰 HK 5              hysteria2 cf=-      dl=-      X
-  246/567 🇭🇰 HK 8              hysteria2 cf=-      dl=-      X
-  247/567 🇭🇰 HK 9              hysteria2 cf=-      dl=-      X
-  248/567 🇭🇰 HK 10             hysteria2 cf=-      dl=-      X
-  249/567 🇭🇰 HK 11             hysteria2 cf=-      dl=-      X
-  250/567 🇭🇰 HK 13             hysteria2 cf=-      dl=-      X
-  251/567 🇭🇰 HK 16             hysteria2 cf=-      dl=-      X
-  252/567 🇭🇰 HK 17             hysteria2 cf=-      dl=-      X
-  253/567 🇭🇰 HK 19             hysteria2 cf=-      dl=-      X
-  254/567 🇭🇰 HK 20             hysteria2 cf=-      dl=-      X
-  255/567 🇭🇰 HK 22             hysteria2 cf=-      dl=-      X
-  256/567 🇭🇰 HK 23             hysteria2 cf=-      dl=-      X
-  257/567 🇭🇰 HK 24             hysteria2 cf=-      dl=-      X
-  258/567 🇭🇰 HK 28             hysteria2 cf=-      dl=-      X
-  259/567 🇭🇰 HK 30             hysteria2 cf=-      dl=-      X
-  260/567 🇭🇰 HK 40             hysteria2 cf=-      dl=-      X
-  261/567 🇭🇰 HK 43             hysteria2 cf=-      dl=-      X
-  262/567 🇭🇰 HK 45             hysteria2 cf=-      dl=-      X
-  263/567 🇭🇰 HK 50             hysteria2 cf=-      dl=-      X
-  264/567 🇭🇰 HK 57             hysteria2 cf=-      dl=-      X
-  265/567 🇭🇰 HK 59             hysteria2 cf=-      dl=-      X
-  266/567 🇭🇰 HK 60             hysteria2 cf=-      dl=-      X
-  267/567 🇭🇰 HK 61             hysteria2 cf=-      dl=-      X
-  268/567 🇭🇰 HK 62             hysteria2 cf=-      dl=-      X
-  269/567 🇭🇰 HK 63             hysteria2 cf=-      dl=-      X
-  270/567 🇭🇰 HK 65             hysteria2 cf=-      dl=-      X
-  271/567 🇭🇰 HK 66             hysteria2 cf=-      dl=-      X
-  272/567 🇭🇰 HK 69             hysteria2 cf=-      dl=-      X
-  273/567 🇭🇰 HK 71             hysteria2 cf=-      dl=-      X
-  274/567 🇭🇰 HK 73             hysteria2 cf=-      dl=-      X
-  275/567 🇭🇰 HK 74             hysteria2 cf=-      dl=-      X
-  276/567 🇭🇰 HK 75             hysteria2 cf=-      dl=-      X
-  277/567 🇭🇰 HK 79             hysteria2 cf=-      dl=-      X
-  278/567 🇭🇰 HK 85             hysteria2 cf=-      dl=-      X
-  279/567 🇭🇰 HK 96             hysteria2 cf=-      dl=-      X
-  280/567 🇭🇰 HK 100            hysteria2 cf=-      dl=-      X
-  281/567 🇭🇰 HK 109            hysteria2 cf=-      dl=-      X
-  282/567 🇭🇰 HK 110            hysteria2 cf=-      dl=-      X
-  283/567 🇭🇰 HK 113            hysteria2 cf=-      dl=-      X
-  284/567 🇭🇰 HK 114            hysteria2 cf=-      dl=-      X
-  285/567 🇭🇰 HK 118            hysteria2 cf=-      dl=-      X
-  286/567 🇭🇰 HK 122            hysteria2 cf=-      dl=-      X
-  287/567 🇭🇰 HK 124            hysteria2 cf=-      dl=-      X
-  288/567 🇭🇰 HK 125            hysteria2 cf=-      dl=-      X
-  289/567 🇭🇰 HK 126            hysteria2 cf=-      dl=-      X
-  290/567 🇭🇰 HK 128            hysteria2 cf=-      dl=-      X
-  291/567 🇭🇰 HK 135            hysteria2 cf=-      dl=-      X
-  292/567 🇭🇰 HK 137            hysteria2 cf=-      dl=-      X
-  293/567 🇭🇰 HK 138            hysteria2 cf=-      dl=-      X
-  294/567 🇭🇰 HK 142            hysteria2 cf=-      dl=-      X
-  295/567 🇭🇰 HK 144            hysteria2 cf=-      dl=-      X
-  296/567 🇭🇰 HK 145            hysteria2 cf=-      dl=-      X
-  297/567 🇭🇰 HK 147            hysteria2 cf=-      dl=-      X
-  298/567 🇭🇰 HK 148            hysteria2 cf=-      dl=-      X
-  299/567 🇭🇰 HK 149            hysteria2 cf=-      dl=-      X
-  300/567 🇭🇰 HK 151            hysteria2 cf=-      dl=-      X
-  301/567 🇭🇰 HK 152            hysteria2 cf=-      dl=-      X
-  302/567 🇭🇰 HK 156            hysteria2 cf=-      dl=-      X
-  303/567 🇭🇰 HK 160            hysteria2 cf=-      dl=-      X
-  304/567 🇭🇰 HK 161            hysteria2 cf=-      dl=-      X
-  305/567 🇭🇰 HK 164            hysteria2 cf=-      dl=-      X
-  306/567 🇭🇰 HK 165            hysteria2 cf=-      dl=-      X
-  307/567 🇭🇰 HK 167            hysteria2 cf=-      dl=-      X
-  308/567 🇭🇰 HK 170            hysteria2 cf=-      dl=-      X
-  309/567 🇭🇰 HK 172            hysteria2 cf=-      dl=-      X
-  310/567 🇭🇰 HK 176            hysteria2 cf=-      dl=-      X
-  311/567 🇭🇰 HK 177            hysteria2 cf=-      dl=-      X
-  312/567 🇭🇰 HK 178            hysteria2 cf=-      dl=-      X
-  313/567 🇭🇰 HK 179            hysteria2 cf=-      dl=-      X
-  314/567 🇭🇰 HK 180            hysteria2 cf=-      dl=-      X
-  315/567 🇭🇰 HK 182            hysteria2 cf=-      dl=-      X
-  316/567 🇭🇰 HK 183            hysteria2 cf=-      dl=-      X
-  317/567 🇭🇰 HK 184            hysteria2 cf=-      dl=-      X
-  318/567 🇭🇰 HK 185            hysteria2 cf=-      dl=-      X
-  319/567 🇭🇰 HK 187            hysteria2 cf=-      dl=-      X
-  320/567 🇭🇰 HK 188            hysteria2 cf=-      dl=-      X
-  321/567 🇭🇰 HK 189            hysteria2 cf=-      dl=-      X
-  322/567 🇭🇰 HK 190            hysteria2 cf=-      dl=-      X
-  323/567 🇭🇰 HK 192            hysteria2 cf=-      dl=-      X
-  324/567 🇭🇰 HK 194            hysteria2 cf=-      dl=-      X
-  325/567 🇭🇰 HK 195            hysteria2 cf=-      dl=-      X
-  326/567 🇭🇰 HK 197            hysteria2 cf=-      dl=-      X
-  327/567 🇭🇰 HK 199            hysteria2 cf=-      dl=-      X
-  328/567 🇭🇰 HK 200            hysteria2 cf=-      dl=-      X
-  329/567 🇭🇰 HK 202            hysteria2 cf=-      dl=-      X
-  330/567 🇭🇰 HK 205            hysteria2 cf=-      dl=-      X
-  331/567 🇭🇰 HK 206            hysteria2 cf=-      dl=-      X
-  332/567 🇭🇰 HK 207            hysteria2 cf=-      dl=-      X
-  333/567 🇭🇰 HK 208            hysteria2 cf=-      dl=-      X
-  334/567 🇭🇰 HK 209            hysteria2 cf=-      dl=-      X
-  335/567 🇭🇰 HK 210            hysteria2 cf=-      dl=-      X
-  336/567 🇭🇰 HK 211            hysteria2 cf=-      dl=-      X
-  337/567 🇭🇰 HK 212            hysteria2 cf=-      dl=-      X
-  338/567 🇭🇰 HK 213            hysteria2 cf=-      dl=-      X
-  339/567 🇭🇰 HK 215            hysteria2 cf=-      dl=-      X
-  340/567 🇭🇰 HK 216            hysteria2 cf=-      dl=-      X
-  341/567 🇭🇰 HK 218            hysteria2 cf=-      dl=-      X
-  342/567 🇭🇰 HK 220            hysteria2 cf=-      dl=-      X
-  343/567 🇭🇰 HK 221            hysteria2 cf=-      dl=-      X
-  344/567 🇭🇰 HK 222            hysteria2 cf=-      dl=-      X
-  345/567 🇭🇰 HK 223            hysteria2 cf=-      dl=-      X
-  346/567 🇭🇰 HK 226            hysteria2 cf=-      dl=-      X
-  347/567 🇭🇰 HK 227            hysteria2 cf=-      dl=-      X
-  348/567 🇭🇰 HK 229            hysteria2 cf=-      dl=-      X
-  349/567 🇭🇰 HK 231            hysteria2 cf=-      dl=-      X
-  350/567 🇭🇰 HK 232            hysteria2 cf=-      dl=-      X
-  351/567 🇭🇰 HK 233            hysteria2 cf=-      dl=-      X
-  352/567 🇭🇰 HK 234            hysteria2 cf=-      dl=-      X
-  353/567 🇭🇰 HK 235            hysteria2 cf=-      dl=-      X
-  354/567 🇭🇰 HK 236            hysteria2 cf=-      dl=-      X
-  355/567 🇭🇰 HK 237            hysteria2 cf=-      dl=-      X
-  356/567 🇭🇰 HK 238            hysteria2 cf=-      dl=-      X
-  357/567 🇭🇰 HK 239            hysteria2 cf=-      dl=-      X
-  358/567 🇭🇰 HK 240            hysteria2 cf=-      dl=-      X
-  359/567 🇭🇰 HK 241            hysteria2 cf=-      dl=-      X
-  360/567 🇭🇰 HK 242            hysteria2 cf=-      dl=-      X
-  361/567 🇭🇰 HK 243            hysteria2 cf=-      dl=-      X
-  362/567 🇭🇰 HK 244            hysteria2 cf=-      dl=-      X
-  363/567 🇭🇰 HK 245            hysteria2 cf=-      dl=-      X
-  364/567 🇭🇰 HK 246            hysteria2 cf=-      dl=-      X
-  365/567 🇭🇰 HK 247            hysteria2 cf=-      dl=-      X
-  366/567 🇭🇰 HK 248            hysteria2 cf=-      dl=-      X
-  367/567 🇭🇰 HK 249            hysteria2 cf=-      dl=-      X
-  368/567 🇭🇰 HK 250            hysteria2 cf=-      dl=-      X
-  369/567 🇭🇰 HK 251            hysteria2 cf=-      dl=-      X
-  370/567 🇭🇰 HK 252            hysteria2 cf=-      dl=-      X
-  371/567 🇭🇰 HK 253            hysteria2 cf=-      dl=-      X
-  372/567 🇭🇰 HK 254            hysteria2 cf=-      dl=-      X
-  373/567 🇭🇰 HK 255            hysteria2 cf=-      dl=-      X
-  374/567 🇭🇰 HK 256            hysteria2 cf=-      dl=-      X
-  375/567 🇭🇰 HK 257            hysteria2 cf=-      dl=-      X
-  376/567 🇭🇰 HK 259            hysteria2 cf=-      dl=-      X
-  377/567 🇭🇰 HK 260            hysteria2 cf=-      dl=-      X
-  378/567 🇭🇰 HK 261            hysteria2 cf=-      dl=-      X
-  379/567 🇸🇬 SG 1              hysteria2 cf=-      dl=-      X
-  380/567 🇸🇬 SG 2              hysteria2 cf=-      dl=-      X
-  381/567 🇸🇬 SG 3              hysteria2 cf=-      dl=-      X
-  382/567 🇸🇬 SG 4              hysteria2 cf=-      dl=-      X
-  383/567 🇸🇬 SG 5              hysteria2 cf=-      dl=-      X
-  384/567 🇸🇬 SG 6              hysteria2 cf=-      dl=-      X
-  385/567 🇸🇬 SG 7              hysteria2 cf=-      dl=-      X
-  386/567 🇸🇬 SG 8              hysteria2 cf=-      dl=-      X
-  387/567 🇸🇬 SG 9              hysteria2 cf=-      dl=-      X
-  388/567 🇸🇬 SG 10             hysteria2 cf=-      dl=-      X
-  389/567 🇸🇬 SG 11             hysteria2 cf=-      dl=-      X
-  390/567 🇸🇬 SG 12             hysteria2 cf=-      dl=-      X
-  391/567 🇸🇬 SG 13             hysteria2 cf=-      dl=-      X
-  392/567 🇸🇬 SG 15             hysteria2 cf=-      dl=-      X
-  393/567 🇸🇬 SG 16             hysteria2 cf=-      dl=-      X
-  394/567 🇸🇬 SG 17             hysteria2 cf=-      dl=-      X
-  395/567 🇸🇬 SG 18             hysteria2 cf=-      dl=-      X
-  396/567 🇸🇬 SG 19             hysteria2 cf=-      dl=-      X
-  397/567 🇸🇬 SG 20             hysteria2 cf=-      dl=-      X
-  398/567 🇸🇬 SG 21             hysteria2 cf=-      dl=-      X
-  399/567 🇸🇬 SG 22             hysteria2 cf=-      dl=-      X
-  400/567 🇸🇬 SG 23             hysteria2 cf=-      dl=-      X
-  401/567 🇸🇬 SG 24             hysteria2 cf=-      dl=-      X
-  402/567 🇸🇬 SG 25             hysteria2 cf=-      dl=-      X
-  403/567 🇸🇬 SG 26             hysteria2 cf=-      dl=-      X
-  404/567 🇸🇬 SG 27             hysteria2 cf=-      dl=-      X
-  405/567 🇸🇬 SG 28             hysteria2 cf=-      dl=-      X
-  406/567 🇸🇬 SG 29             hysteria2 cf=-      dl=-      X
-  407/567 🇸🇬 SG 30             hysteria2 cf=-      dl=-      X
-  408/567 🇸🇬 SG 31             hysteria2 cf=-      dl=-      X
-  409/567 🇸🇬 SG 32             hysteria2 cf=-      dl=-      X
-  410/567 🇸🇬 SG 33             hysteria2 cf=-      dl=-      X
-  411/567 🇸🇬 SG 34             hysteria2 cf=-      dl=-      X
-  412/567 🇸🇬 SG 35             hysteria2 cf=-      dl=-      X
-  413/567 🇸🇬 SG 36             hysteria2 cf=-      dl=-      X
-  414/567 🇸🇬 SG 37             hysteria2 cf=-      dl=-      X
-  415/567 🇸🇬 SG 38             hysteria2 cf=-      dl=-      X
-  416/567 🇸🇬 SG 39             hysteria2 cf=-      dl=-      X
-  417/567 🇸🇬 SG 40             hysteria2 cf=-      dl=-      X
-  418/567 🇸🇬 SG 41             hysteria2 cf=-      dl=-      X
-  419/567 🇸🇬 SG 42             hysteria2 cf=-      dl=-      X
-  420/567 🇸🇬 SG 43             hysteria2 cf=-      dl=-      X
-  421/567 🇸🇬 SG 44             hysteria2 cf=-      dl=-      X
-  422/567 🇸🇬 SG 46             hysteria2 cf=-      dl=-      X
-  423/567 🇸🇬 SG 50             hysteria2 cf=215    dl=91     OK
-  424/567 🇰🇷 KR 2              hysteria2 cf=-      dl=-      X
-  425/567 🇰🇷 KR 3              hysteria2 cf=-      dl=-      X
-  426/567 🇰🇷 KR 10             hysteria2 cf=-      dl=-      X
-  427/567 🇰🇷 KR 16             hysteria2 cf=-      dl=-      X
-  428/567 🇦🇺 AU 1              hysteria2 cf=-      dl=-      X
-  429/567 PRX11 | @proxystore1 vless   cf=-      dl=-      X
-  430/567 Channel id: @ConfigV vless   cf=-      dl=-      X
-  431/567 @ConfigV2RayNG 🇭🇰    vless   cf=-      dl=-      X
-  432/567 Channel id: @ConfigV vless   cf=-      dl=-      X
-  433/567 🇸🇬 SG | 188.166.220. ss      cf=-      dl=-      X
-  434/567 🏴‍☠️ UN | mohandesss vless   cf=-      dl=-      X
-  435/567 🇻🇳 VN | 221.133.21.1 vless   cf=-      dl=-      X
-  436/567 🇦🇺 AU | 82.24.203.20 vless   cf=-      dl=-      X
-  437/567 🇨🇳 CN | 118.145.128. vless   cf=-      dl=-      X
-  438/567 v2go | 🇯🇵 JP | VLESS vless   cf=275    dl=115    OK
-  439/567 v2go | 🇯🇵 JP | VLESS vless   cf=-      dl=-      X
-  440/567 v2go | 🇸🇬 SG | VLESS vless   cf=-      dl=-      X
-  441/567 v2go | 🇰🇷 KR | VLESS vless   cf=722    dl=64     OK
-  442/567 v2go | 🇸🇬 SG | VLESS vless   cf=1194   dl=44     OK
-  443/567 v2go | 🇰🇷 KR | VLESS vless   cf=1441   dl=21     OK
-  444/567 v2go | 🇹🇼 TW | VLESS vless   cf=509    dl=80     OK
-  445/567 v2go | 🇯🇵 JP | VLESS vless   cf=689    dl=77     OK
-  446/567 v2go | 🇸🇬 SG | VLESS vless   cf=677    dl=63     OK
-  447/567 v2go | 🇮🇳 IN | VLESS vless   cf=709    dl=66     OK
-  448/567 v2go | 🇦🇺 AU | VLESS vless   cf=765    dl=27     OK
-  449/567 v2go | 🇻🇳 VN | VLESS vless   cf=2508   dl=16     OK
-  450/567 v2go | 🇭🇰 HK | VLESS vless   cf=1489   dl=7      OK
-  451/567 v2go | 🇯🇵 JP | VLESS vless   cf=415    dl=103    OK
-  452/567 [🛜] @Firmfox [96-484 vmess   cf=-      dl=-      X
-  453/567 [🛜] @Firmfox [19-147 vmess   cf=-      dl=-      X
-  454/567 🇸🇬SG-15.235.197.4-84 trojan  cf=-      dl=-      X
-  455/567                      vmess   cf=-      dl=-      X
-  456/567                      vmess   cf=-      dl=-      X
-  457/567                      vmess   cf=-      dl=-      X
-  458/567                      vmess   cf=-      dl=-      X
-  459/567 🇦🇺AU-103.224.212.216 trojan  cf=-      dl=-      X
-  460/567                      vmess   cf=-      dl=-      X
-  461/567                      vmess   cf=-      dl=-      X
-  462/567                      vmess   cf=-      dl=-      X
-  463/567 🇦🇺AU-103.224.212.216 trojan  cf=-      dl=-      X
-  464/567 🇸🇬SG-51.79.161.232-7 ss      cf=-      dl=-      X
-  465/567 🇦🇺AU-45.79.238.129-7 ss      cf=-      dl=-      X
-  466/567 🇸🇬SG-3.0.148.195-342 ss      cf=-      dl=-      X
-  467/567 🇸🇬SG-54.254.129.246- ss      cf=-      dl=-      X
-  468/567 🇯🇵JP-153.125.148.41- trojan  cf=-      dl=-      X
-  469/567 🇸🇬SG-43.160.197.160- trojan  cf=-      dl=-      X
-  470/567 🇦🇺AU-162.4.84.241-53 trojan  cf=-      dl=-      X
-  471/567 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
-  472/567 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
-  473/567 🇮🇳IN-152.67.160.174- trojan  cf=-      dl=-      X
-  474/567 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
-  475/567 🇰🇷KR-144.24.72.126-3 trojan  cf=-      dl=-      X
-  476/567 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
-  477/567 🏁RELAY-172.67.215.25 trojan  cf=-      dl=-      X
-  478/567 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
-  479/567 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
-  480/567 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
-  481/567 🇩🇪DE-157.90.33.74-62 trojan  cf=-      dl=-      X
-  482/567 🇰🇷KR-221.155.202.236 trojan  cf=-      dl=-      X
-  483/567 🇰🇷KR-221.155.195.131 trojan  cf=-      dl=-      X
-  484/567 🇰🇷KR-221.155.195.131 trojan  cf=-      dl=-      X
-  485/567 🇹🇼TW-60.250.80.31-37 trojan  cf=-      dl=-      X
-  486/567 🇹🇼TW-60.250.80.130-3 trojan  cf=-      dl=-      X
-  487/567 🇹🇼TW-220.128.128.151 trojan  cf=-      dl=-      X
-  488/567 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
-  489/567 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
-  490/567 🇹🇼TW-60.250.80.130-3 trojan  cf=-      dl=-      X
-  491/567 🇹🇼TW-60.250.80.31-00 trojan  cf=-      dl=-      X
-  492/567 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
-  493/567 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
-  494/567 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
-  495/567 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
-  496/567 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
-  497/567 🇯🇵JP-152.175.38.59-3 trojan  cf=-      dl=-      X
-  498/567 🇯🇵JP-152.175.38.171- trojan  cf=-      dl=-      X
-  499/567 🇯🇵JP-152.175.38.179- trojan  cf=-      dl=-      X
-  500/567 🇯🇵JP-152.175.38.29-3 trojan  cf=-      dl=-      X
-  501/567 🇯🇵JP-152.175.38.67-3 trojan  cf=-      dl=-      X
-  502/567 🇯🇵JP-152.175.38.196- trojan  cf=-      dl=-      X
-  503/567 🇯🇵JP-152.175.38.197- trojan  cf=-      dl=-      X
-  504/567 🇯🇵JP-152.175.38.59-3 trojan  cf=-      dl=-      X
-  505/567 🇭🇰HK-119.246.1.143-1 trojan  cf=-      dl=-      X
-  506/567 🇸🇬SG-91.243.81.248-5 trojan  cf=-      dl=-      X
-  507/567 🇯🇵JP-18.179.31.199-5 trojan  cf=-      dl=-      X
-  508/567 🇭🇰HK-219.76.13.181-7 trojan  cf=-      dl=-      X
-  509/567 🇸🇬SG-172.104.51.247- trojan  cf=-      dl=-      X
-  510/567 🇭🇰HK-20.187.85.198-5 trojan  cf=-      dl=-      X
-  511/567 🇸🇬SG-103.25.202.114- trojan  cf=-      dl=-      X
-  512/567 🇭🇰HK-104.253.175.99- trojan  cf=-      dl=-      X
-  513/567 🇯🇵JP-108.160.132.178 trojan  cf=-      dl=-      X
-  514/567 🇰🇷KR-118.218.10.159- trojan  cf=-      dl=-      X
-  515/567 🇯🇵JP-124.156.208.160 trojan  cf=-      dl=-      X
-  516/567 🇰🇷KR-132.226.23.185- trojan  cf=-      dl=-      X
-  517/567 🇯🇵JP-133.18.140.38-0 trojan  cf=-      dl=-      X
-  518/567 🇸🇬SG-139.162.62.195- trojan  cf=-      dl=-      X
-  519/567 🇰🇷KR-146.56.187.1-10 trojan  cf=-      dl=-      X
-  520/567 🇯🇵JP-149.28.21.106-0 trojan  cf=-      dl=-      X
-  521/567 🇯🇵JP-150.230.212.247 trojan  cf=-      dl=-      X
-  522/567 🇰🇷KR-150.230.249.88- trojan  cf=-      dl=-      X
-  523/567 🇯🇵JP-156.246.91.9-08 trojan  cf=-      dl=-      X
-  524/567 🇰🇷KR-158.180.71.69-0 trojan  cf=-      dl=-      X
-  525/567 🇰🇷KR-158.247.199.106 trojan  cf=-      dl=-      X
-  526/567 🇸🇬SG-159.223.41.212- trojan  cf=-      dl=-      X
-  527/567 🇸🇬SG-161.118.213.45- trojan  cf=-      dl=-      X
-  528/567 🇯🇵JP-168.138.212.80- trojan  cf=-      dl=-      X
-  529/567 🇸🇬SG-168.144.109.68- trojan  cf=-      dl=-      X
-  530/567 🇸🇬SG-168.144.96.147- trojan  cf=-      dl=-      X
-  531/567 🇯🇵JP-172.104.120.92- trojan  cf=-      dl=-      X
-  532/567 🇯🇵JP-172.104.80.248- trojan  cf=-      dl=-      X
-  533/567 🇯🇵JP-172.104.81.253- trojan  cf=-      dl=-      X
-  534/567 🇯🇵JP-172.104.86.229- trojan  cf=-      dl=-      X
-  535/567 🇯🇵JP-172.237.13.221- trojan  cf=-      dl=-      X
-  536/567 🇭🇰HK-216.236.38.234- trojan  cf=-      dl=-      X
-  537/567 🇸🇬SG-43.169.19.179-0 trojan  cf=-      dl=-      X
-  538/567 🇭🇰HK-45.38.60.139-10 trojan  cf=-      dl=-      X
-  539/567 🇰🇷KR-54.180.151.15-1 trojan  cf=-      dl=-      X
-  540/567 🇰🇷KR-64.110.70.64-09 trojan  cf=-      dl=-      X
-  541/567 🇭🇰HK-83.229.121.78-5 trojan  cf=-      dl=-      X
-  542/567 🇯🇵JP-96.126.130.217- trojan  cf=-      dl=-      X
-  543/567 🇮🇩ID-103.226.139.201 trojan  cf=-      dl=-      X
-  544/567 🇸🇬SG-18.140.67.76-61 trojan  cf=-      dl=-      X
-  545/567 🇰🇷KR-3.34.6.217-4691 trojan  cf=-      dl=-      X
-  546/567                      vmess   cf=-      dl=-      X
-  547/567                      vmess   cf=-      dl=-      X
-  548/567                      vmess   cf=-      dl=-      X
-  549/567                      vmess   cf=-      dl=-      X
-  550/567                      vmess   cf=-      dl=-      X
-  551/567                      vmess   cf=-      dl=-      X
-  552/567                      vmess   cf=-      dl=-      X
-  553/567                      vless   cf=-      dl=-      X
-  554/567 [freeSub#021] D🔴🇹🇭ho socks5  cf=1193   dl=41     OK
-  555/567 [zhuhaiuk#023] JP -  socks5  cf=570    dl=4      OK
-  556/567 [zhuhaiuk#026] KR -  trojan  cf=-      dl=-      X
-  557/567 [ermaozi#035] 🇭🇰2348 hysteria2 cf=-      dl=-      X
-  558/567 [ermaozi#036] 🇭🇰2349 hysteria2 cf=-      dl=-      X
-  559/567 [ermaozi#045] 🇯🇵[www vless   cf=-      dl=-      X
-  560/567 [ermaozi#049] 🇭🇰[www ss      cf=-      dl=-      X
-  561/567 [ermaozi#053] 🇸🇬[www ss      cf=-      dl=-      X
-  562/567 [ermaozi#081] 🇯🇵JP_1 socks5  cf=684    dl=71     OK
-  563/567 [ermaozi#090] 🇰🇷 韩国  hysteria2 cf=-      dl=-      X
-  564/567 [Eternity#056] 🇸🇬SG- ss      cf=404    dl=67     OK
-  565/567 [Eternity#073] 🇰🇷KR- ss      cf=-      dl=-      X
-  566/567 [Eternity#075] 🇰🇷KR- ss      cf=-      dl=-      X
-  567/567 [Eternity#079] MO-45 trojan  cf=-      dl=-      X
+    1/574                      vmess   cf=-      dl=-      X
+    2/574 🇭🇰HK香港丨yoyapai.com\r trojan  cf=-      dl=-      X
+    3/574 🇨🇳 TW台湾(mibei77.com  ss      cf=220    dl=142    OK
+    4/574 HK - zhuhai.uk       socks5  cf=651    dl=75     OK
+    5/574 HK - zhuhai.uk 02    vless   cf=-      dl=-      X
+    6/574 TH - zhuhai.uk       socks5  cf=1351   dl=41     OK
+    7/574 VN - zhuhai.uk       socks5  cf=1348   dl=39     OK
+    8/574 TH - zhuhai.uk 02    socks5  cf=1294   dl=42     OK
+    9/574 SG - zhuhai.uk       socks5  cf=894    dl=50     OK
+   10/574 SG - zhuhai.uk 02    vless   cf=-      dl=-      X
+   11/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   12/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   13/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   14/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   15/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   16/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   17/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   18/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   19/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   20/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   21/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   22/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   23/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   24/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   25/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   26/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   27/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   28/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   29/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   30/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   31/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   32/574 🇭🇰 香港 | HKG          hysteria2 cf=-      dl=-      X
+   33/574 🇭🇰 机场推荐:dafei.de 香港  vless   cf=-      dl=-      X
+   34/574 🇭🇰 机场推荐:dafei.de 香港  vless   cf=-      dl=-      X
+   35/574 🇭🇰 机场推荐:dafei.de 香港  hysteria2 cf=-      dl=-      X
+   36/574 🇸🇬 机场推荐:dafei.de 新加坡 vless   cf=-      dl=-      X
+   37/574 🇸🇬 机场推荐:dafei.de 新加坡 vless   cf=674    dl=59     OK
+   38/574 🇭🇰 香港 01             hysteria2 cf=-      dl=-      X
+   39/574 🇭🇰 香港 02             vless   cf=-      dl=-      X
+   40/574 🇭🇰 香港 03             hysteria2 cf=-      dl=-      X
+   41/574 🇯🇵 日本 01             hysteria2 cf=-      dl=-      X
+   42/574 🇯🇵 日本 02             vless   cf=-      dl=-      X
+   43/574 🇯🇵 日本 03             ss      cf=-      dl=-      X
+   44/574 @ConfigV2RayNG 🇭🇰    hysteria2 cf=-      dl=-      X
+   45/574 🇸🇬214601 | ⚡️Telegra hysteria2 cf=-      dl=-      X
+   46/574 🇸🇬[www.v2nodes.com]  vless   cf=46     dl=-      X
+   47/574 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
+   48/574 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
+   49/574 🇸🇬[www.v2nodes.com]  vless   cf=15002  dl=-      X
+   50/574 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
+   51/574 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
+   52/574 🇭🇰[www.v2nodes.com]  vless   cf=-      dl=-      X
+   53/574 🇮🇳[www.v2nodes.com]  vless   cf=-      dl=-      X
+   54/574 🇯🇵[www.v2nodes.com]  vless   cf=-      dl=-      X
+   55/574 🇯🇵[www.v2nodes.com]  vless   cf=-      dl=-      X
+   56/574 🇰🇷[www.v2nodes.com]  vless   cf=582    dl=68     OK
+   57/574 🇰🇷[www.v2nodes.com]  vless   cf=-      dl=-      X
+   58/574 🇻🇳[www.v2nodes.com]  vless   cf=-      dl=-      X
+   59/574 🇸🇬[www.v2nodes.com]  vless   cf=-      dl=-      X
+   60/574 🇸🇬[www.v2nodes.com]  vless   cf=15002  dl=-      X
+   61/574 🇸🇬[www.v2nodes.com]  vless   cf=59     dl=-      X
+   62/574 🇻🇳[www.v2nodes.com]  vless   cf=816    dl=43     OK
+   63/574 🇯🇵[www.v2nodes.com]  ss      cf=317    dl=-      X
+   64/574 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
+   65/574 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
+   66/574 🇯🇵[www.v2nodes.com]  ss      cf=-      dl=-      X
+   67/574 🇸🇬[www.v2nodes.com]  ss      cf=451    dl=72     OK
+   68/574 🇸🇬[www.v2nodes.com]  ss      cf=456    dl=72     OK
+   69/574 🇸🇬[www.v2nodes.com]  ss      cf=451    dl=68     OK
+   70/574 🇲🇾[www.v2nodes.com]  trojan  cf=1138   dl=6      OK
+   71/574 日本3|@ripaojiedian    vless   cf=-      dl=-      X
+   72/574 香港1|@ripaojiedian    vless   cf=-      dl=-      X
+   73/574 香港3|@ripaojiedian    vless   cf=-      dl=-      X
+   74/574 日本|@ripaojiedian     vless   cf=-      dl=-      X
+   75/574 日本1|@ripaojiedian    vless   cf=-      dl=-      X
+   76/574 日本2|@ripaojiedian    vless   cf=-      dl=-      X
+   77/574 日本4|@ripaojiedian    vless   cf=-      dl=-      X
+   78/574 韩国|@ripaojiedian     vless   cf=-      dl=-      X
+   79/574 新加坡|@ripaojiedian    vless   cf=-      dl=-      X
+   80/574 台湾4|@ripaojiedian    vless   cf=-      dl=-      X
+   81/574 🇩🇪DE_5|2.3MB/s       vless   cf=77     dl=357    OK
+   82/574 🇭🇰 香港 | HKG #1       vless   cf=-      dl=-      X
+   83/574 🇭🇰 香港 | HKG #2       vless   cf=-      dl=-      X
+   84/574 🇭🇰 香港 | HKG #4       vless   cf=-      dl=-      X
+   85/574 🇮🇳 印度 | IND #1       trojan  cf=-      dl=-      X
+   86/574 🇰🇷 韩国 | KOR #1       vless   cf=-      dl=-      X
+   87/574 🇸🇬 新加坡 | SGP #1      vless   cf=-      dl=-      X
+   88/574 🇸🇬 新加坡 | SGP #2      hysteria2 cf=-      dl=-      X
+   89/574 🇮🇳_印度                vless   cf=5001   dl=9      OK
+   90/574 🇸🇬_新加坡 (4)           vless   cf=1221   dl=4      OK
+   91/574 🇯🇵_日本                vless   cf=1037   dl=5      OK
+   92/574 🇮🇳_印度 (4)            vless   cf=4754   dl=9      OK
+   93/574 🇯🇵_日本 (5)            vless   cf=1144   dl=12     OK
+   94/574 🇸🇬_新加坡 (7)           vless   cf=1780   dl=4      OK
+   95/574 🇯🇵_日本 (9)            vless   cf=884    dl=4      OK
+   96/574 🇮🇳_印度 (7)            vless   cf=1187   dl=9      OK
+   97/574 🇯🇵_日本 (10)           vless   cf=753    dl=6      OK
+   98/574 🇯🇵_日本 (13)           vless   cf=766    dl=7      OK
+   99/574 🇸🇬_新加坡               vless   cf=677    dl=61     OK
+  100/574 🇸🇬_新加坡 (2)           vless   cf=857    dl=57     OK
+  101/574 🇹🇼_台湾 (8)            vless   cf=-      dl=-      X
+  102/574 🇭🇰_香港 (4)            vless   cf=1063   dl=6      OK
+  103/574 🇸🇬_新加坡 (5)           vless   cf=683    dl=64     OK
+  104/574 🇯🇵_日本 (2)            vless   cf=-      dl=-      X
+  105/574 🇰🇷_韩国 (4)            vless   cf=542    dl=16     OK
+  106/574 🇦🇺_澳大利亚 (2)          vless   cf=-      dl=-      X
+  107/574 🇸🇬_新加坡 (8)           vless   cf=690    dl=65     OK
+  108/574 🇮🇳_印度 (5)            vless   cf=-      dl=-      X
+  109/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  110/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  111/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  112/574 🇯🇵JP日本節點丨yoyapai.com vless   cf=-      dl=-      X
+  113/574 🇯🇵JP日本節點丨yoyapai.com vless   cf=-      dl=-      X
+  114/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  115/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  116/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  117/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  118/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  119/574 🇯🇵JP日本丨yoyapai.com   vless   cf=-      dl=-      X
+  120/574 🇹🇭TH泰國丨yoyapai.com   vless   cf=-      dl=-      X
+  121/574 🇹🇭 Thailand泰国丨yoyapa vless   cf=-      dl=-      X
+  122/574 🇯🇵JP日本丨yoyapai.com   vless   cf=-      dl=-      X
+  123/574 🇯🇵JP日本丨yoyapai.com   vless   cf=694    dl=50     OK
+  124/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  125/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  126/574 🇭🇰HK香港節點丨yoyapai.com vless   cf=-      dl=-      X
+  127/574 🇹🇭TH泰國丨yoyapai.com   vless   cf=-      dl=-      X
+  128/574 JP日本丨yoyapai.com     vless   cf=-      dl=-      X
+  129/574 🇰🇷KR韩国丨yoyapai.com   vless   cf=-      dl=-      X
+  130/574 🇮🇳IN印度丨yoyapai.com   vless   cf=-      dl=-      X
+  131/574 🇹🇼TW臺灣丨yoyapai.com   vless   cf=-      dl=-      X
+  132/574 🇰🇷KR韩國丨yoyapai.com   vless   cf=-      dl=-      X
+  133/574 🇭🇰HK香港丨yoyapai.com   vless   cf=-      dl=-      X
+  134/574 🇸🇬SG新加坡丨yoyapai.com  vless   cf=-      dl=-      X
+  135/574 🇻🇳VN越南丨yoyapai.com   vless   cf=-      dl=-      X
+  136/574 🇸🇬SG新加坡丨yoyapai.com  vless   cf=-      dl=-      X
+  137/574 🇦🇪AE阿联酋丨yoyapai.com  vless   cf=-      dl=-      X
+  138/574 TW台湾(mibei77.com 米贝节 vless   cf=-      dl=-      X
+  139/574 SG新加坡(mibei77.com 米贝 vless   cf=240    dl=101    OK
+  140/574 HK香港(mibei77.com 米贝节 vless   cf=-      dl=-      X
+  141/574 HK香港(mibei77.com 米贝节 vless   cf=919    dl=33     OK
+  142/574 HK香港(mibei77.com 米贝节 vless   cf=-      dl=-      X
+  143/574 🇭🇰HK_1|243KB/s|A004- hysteria2 cf=-      dl=-      X
+  144/574 🇸🇬SG_1|85KB/s|M003-2 vless   cf=1067   dl=48     OK
+  145/574 🇯🇵JP_1|66KB/s|B006-2 ss      cf=315    dl=55     OK
+  146/574 🇸🇬_SG_新加坡_IPV4       vless   cf=-      dl=-      X
+  147/574 Rose | 🇭🇰 HK | HYSTE hysteria2 cf=-      dl=-      X
+  148/574 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
+  149/574 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
+  150/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=98     OK
+  151/574 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
+  152/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=98     OK
+  153/574 Rose | 🇯🇵 JP | SS |  ss      cf=318    dl=6      OK
+  154/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=7      OK
+  155/574 Rose | 🇯🇵 JP | SS |  ss      cf=321    dl=102    OK
+  156/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=98     OK
+  157/574 Rose | 🇯🇵 JP | SS |  ss      cf=323    dl=4      OK
+  158/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=7      OK
+  159/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=99     OK
+  160/574 Rose | 🇯🇵 JP | SS |  ss      cf=318    dl=26     OK
+  161/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=13     OK
+  162/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=99     OK
+  163/574 Rose | 🇯🇵 JP | SS |  ss      cf=319    dl=10     OK
+  164/574 Rose | 🇯🇵 JP | SS |  ss      cf=313    dl=19     OK
+  165/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=98     OK
+  166/574 Rose | 🇯🇵 JP | SS |  ss      cf=319    dl=23     OK
+  167/574 Rose | 🇯🇵 JP | SS |  ss      cf=325    dl=95     OK
+  168/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=98     OK
+  169/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=98     OK
+  170/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=21     OK
+  171/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=99     OK
+  172/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=7      OK
+  173/574 Rose | 🇯🇵 JP | SS |  ss      cf=327    dl=10     OK
+  174/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=10     OK
+  175/574 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
+  176/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=4      OK
+  177/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=35     OK
+  178/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=4      OK
+  179/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=9      OK
+  180/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=98     OK
+  181/574 Rose | 🇮🇳 IN | SS |  ss      cf=404    dl=33     OK
+  182/574 Rose | 🇸🇬 SG | SS |  ss      cf=454    dl=72     OK
+  183/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=95     OK
+  184/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=101    OK
+  185/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=61     OK
+  186/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=6      OK
+  187/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=6      OK
+  188/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=72     OK
+  189/574 Rose | 🇯🇵 JP | SS |  ss      cf=318    dl=102    OK
+  190/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=101    OK
+  191/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=51     OK
+  192/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=95     OK
+  193/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=100    OK
+  194/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=102    OK
+  195/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=6      OK
+  196/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=57     OK
+  197/574 Rose | 🇯🇵 JP | SS |  ss      cf=729    dl=11     OK
+  198/574 Rose | 🇯🇵 JP | SS |  ss      cf=318    dl=6      OK
+  199/574 Rose | 🇯🇵 JP | SS |  ss      cf=318    dl=100    OK
+  200/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=37     OK
+  201/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=89     OK
+  202/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=61     OK
+  203/574 Rose | 🇯🇵 JP | SS |  ss      cf=321    dl=8      OK
+  204/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=10     OK
+  205/574 Rose | 🇭🇰 HK | SS |  ss      cf=448    dl=74     OK
+  206/574 Rose | 🇯🇵 JP | SS |  ss      cf=319    dl=5      OK
+  207/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=6      OK
+  208/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=-      X
+  209/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=6      OK
+  210/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=85     OK
+  211/574 Rose | 🇯🇵 JP | SS |  ss      cf=327    dl=9      OK
+  212/574 Rose | 🇯🇵 JP | SS |  ss      cf=316    dl=101    OK
+  213/574 Rose | 🇯🇵 JP | SS |  ss      cf=314    dl=100    OK
+  214/574 Rose | 🇯🇵 JP | SS |  ss      cf=315    dl=-      X
+  215/574 Rose | 🇲🇾 MY | SS |  ss      cf=-      dl=-      X
+  216/574 Rose | 🇵🇭 PH | SS |  ss      cf=517    dl=60     OK
+  217/574 Rose | 🇯🇵 JP | SS |  ss      cf=325    dl=98     OK
+  218/574 Rose | 🇯🇵 JP | SS |  ss      cf=309    dl=5      OK
+  219/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=5      OK
+  220/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=10     OK
+  221/574 Rose | 🇯🇵 JP | SS |  ss      cf=317    dl=100    OK
+  222/574 Rose | 🇯🇵 JP | SS |  ss      cf=603    dl=23     OK
+  223/574 Rose | 🇯🇵 JP | SS |  ss      cf=579    dl=24     OK
+  224/574 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
+  225/574 Rose | 🇸🇬 SG | SS |  ss      cf=-      dl=-      X
+  226/574 Rose | 🇯🇵 JP | SS |  ss      cf=-      dl=-      X
+  227/574 Rose | 🇰🇷 KR | SS |  ss      cf=452    dl=48     OK
+  228/574 Rose | 🇰🇷 KR | SS |  ss      cf=388    dl=45     OK
+  229/574                      vmess   cf=-      dl=-      X
+  230/574                      vmess   cf=-      dl=-      X
+  231/574                      vmess   cf=-      dl=-      X
+  232/574                      vmess   cf=-      dl=-      X
+  233/574 🔥Join+Telegram:@Fara ss      cf=-      dl=-      X
+  234/574 🇸🇬SG_1|175KB/s|A004- vless   cf=787    dl=55     OK
+  235/574 🇹🇼TW_1|167KB/s|A004- hysteria2 cf=-      dl=-      X
+  236/574 🇯🇵 JP · Tokyo · Shad ss      cf=317    dl=9      OK
+  237/574 🇯🇵 JP · Tokyo · Shad ss      cf=314    dl=5      OK
+  238/574 🇯🇵 JP · Tokyo · Shad ss      cf=316    dl=24     OK
+  239/574 🇯🇵 JP · Tokyo · Shad ss      cf=320    dl=5      OK
+  240/574 🇯🇵 JP · Tokyo · Shad ss      cf=316    dl=4      OK
+  241/574 🇯🇵 JP · Tokyo · Shad ss      cf=316    dl=7      OK
+  242/574 🇸🇬 SG · Singapore ·  ss      cf=452    dl=71     OK
+  243/574                      vmess   cf=1005   dl=42     OK
+  244/574 🇯🇵 JP 1              hysteria2 cf=-      dl=-      X
+  245/574 🇯🇵 JP 2              hysteria2 cf=-      dl=-      X
+  246/574 🇯🇵 JP 7              hysteria2 cf=165    dl=149    OK
+  247/574 🇯🇵 JP 10             hysteria2 cf=173    dl=6      OK
+  248/574 🇭🇰 HK 1              hysteria2 cf=-      dl=-      X
+  249/574 🇭🇰 HK 2              hysteria2 cf=-      dl=-      X
+  250/574 🇭🇰 HK 3              hysteria2 cf=-      dl=-      X
+  251/574 🇭🇰 HK 4              hysteria2 cf=-      dl=-      X
+  252/574 🇭🇰 HK 5              hysteria2 cf=-      dl=-      X
+  253/574 🇭🇰 HK 7              hysteria2 cf=-      dl=-      X
+  254/574 🇭🇰 HK 8              hysteria2 cf=-      dl=-      X
+  255/574 🇭🇰 HK 9              hysteria2 cf=-      dl=-      X
+  256/574 🇭🇰 HK 10             hysteria2 cf=-      dl=-      X
+  257/574 🇭🇰 HK 11             hysteria2 cf=-      dl=-      X
+  258/574 🇭🇰 HK 13             hysteria2 cf=-      dl=-      X
+  259/574 🇭🇰 HK 16             hysteria2 cf=-      dl=-      X
+  260/574 🇭🇰 HK 17             hysteria2 cf=-      dl=-      X
+  261/574 🇭🇰 HK 19             hysteria2 cf=-      dl=-      X
+  262/574 🇭🇰 HK 20             hysteria2 cf=-      dl=-      X
+  263/574 🇭🇰 HK 22             hysteria2 cf=-      dl=-      X
+  264/574 🇭🇰 HK 23             hysteria2 cf=-      dl=-      X
+  265/574 🇭🇰 HK 24             hysteria2 cf=-      dl=-      X
+  266/574 🇭🇰 HK 28             hysteria2 cf=-      dl=-      X
+  267/574 🇭🇰 HK 30             hysteria2 cf=-      dl=-      X
+  268/574 🇭🇰 HK 40             hysteria2 cf=-      dl=-      X
+  269/574 🇭🇰 HK 43             hysteria2 cf=-      dl=-      X
+  270/574 🇭🇰 HK 59             hysteria2 cf=-      dl=-      X
+  271/574 🇭🇰 HK 60             hysteria2 cf=-      dl=-      X
+  272/574 🇭🇰 HK 61             hysteria2 cf=-      dl=-      X
+  273/574 🇭🇰 HK 62             hysteria2 cf=-      dl=-      X
+  274/574 🇭🇰 HK 63             hysteria2 cf=-      dl=-      X
+  275/574 🇭🇰 HK 65             hysteria2 cf=-      dl=-      X
+  276/574 🇭🇰 HK 66             hysteria2 cf=-      dl=-      X
+  277/574 🇭🇰 HK 69             hysteria2 cf=-      dl=-      X
+  278/574 🇭🇰 HK 73             hysteria2 cf=-      dl=-      X
+  279/574 🇭🇰 HK 74             hysteria2 cf=-      dl=-      X
+  280/574 🇭🇰 HK 75             hysteria2 cf=-      dl=-      X
+  281/574 🇭🇰 HK 79             hysteria2 cf=-      dl=-      X
+  282/574 🇭🇰 HK 85             hysteria2 cf=-      dl=-      X
+  283/574 🇭🇰 HK 99             hysteria2 cf=-      dl=-      X
+  284/574 🇭🇰 HK 100            hysteria2 cf=-      dl=-      X
+  285/574 🇭🇰 HK 103            hysteria2 cf=-      dl=-      X
+  286/574 🇭🇰 HK 109            hysteria2 cf=-      dl=-      X
+  287/574 🇭🇰 HK 110            hysteria2 cf=-      dl=-      X
+  288/574 🇭🇰 HK 113            hysteria2 cf=-      dl=-      X
+  289/574 🇭🇰 HK 114            hysteria2 cf=-      dl=-      X
+  290/574 🇭🇰 HK 118            hysteria2 cf=-      dl=-      X
+  291/574 🇭🇰 HK 122            hysteria2 cf=-      dl=-      X
+  292/574 🇭🇰 HK 124            hysteria2 cf=-      dl=-      X
+  293/574 🇭🇰 HK 125            hysteria2 cf=-      dl=-      X
+  294/574 🇭🇰 HK 126            hysteria2 cf=-      dl=-      X
+  295/574 🇭🇰 HK 128            hysteria2 cf=-      dl=-      X
+  296/574 🇭🇰 HK 135            hysteria2 cf=-      dl=-      X
+  297/574 🇭🇰 HK 137            hysteria2 cf=-      dl=-      X
+  298/574 🇭🇰 HK 138            hysteria2 cf=-      dl=-      X
+  299/574 🇭🇰 HK 142            hysteria2 cf=-      dl=-      X
+  300/574 🇭🇰 HK 144            hysteria2 cf=-      dl=-      X
+  301/574 🇭🇰 HK 145            hysteria2 cf=-      dl=-      X
+  302/574 🇭🇰 HK 147            hysteria2 cf=-      dl=-      X
+  303/574 🇭🇰 HK 148            hysteria2 cf=-      dl=-      X
+  304/574 🇭🇰 HK 151            hysteria2 cf=-      dl=-      X
+  305/574 🇭🇰 HK 152            hysteria2 cf=-      dl=-      X
+  306/574 🇭🇰 HK 156            hysteria2 cf=-      dl=-      X
+  307/574 🇭🇰 HK 159            hysteria2 cf=-      dl=-      X
+  308/574 🇭🇰 HK 160            hysteria2 cf=-      dl=-      X
+  309/574 🇭🇰 HK 161            hysteria2 cf=-      dl=-      X
+  310/574 🇭🇰 HK 165            hysteria2 cf=-      dl=-      X
+  311/574 🇭🇰 HK 167            hysteria2 cf=-      dl=-      X
+  312/574 🇭🇰 HK 170            hysteria2 cf=-      dl=-      X
+  313/574 🇭🇰 HK 172            hysteria2 cf=-      dl=-      X
+  314/574 🇭🇰 HK 176            hysteria2 cf=-      dl=-      X
+  315/574 🇭🇰 HK 177            hysteria2 cf=-      dl=-      X
+  316/574 🇭🇰 HK 179            hysteria2 cf=-      dl=-      X
+  317/574 🇭🇰 HK 180            hysteria2 cf=-      dl=-      X
+  318/574 🇭🇰 HK 182            hysteria2 cf=-      dl=-      X
+  319/574 🇭🇰 HK 183            hysteria2 cf=-      dl=-      X
+  320/574 🇭🇰 HK 184            hysteria2 cf=-      dl=-      X
+  321/574 🇭🇰 HK 185            hysteria2 cf=-      dl=-      X
+  322/574 🇭🇰 HK 187            hysteria2 cf=-      dl=-      X
+  323/574 🇭🇰 HK 188            hysteria2 cf=-      dl=-      X
+  324/574 🇭🇰 HK 189            hysteria2 cf=-      dl=-      X
+  325/574 🇭🇰 HK 190            hysteria2 cf=-      dl=-      X
+  326/574 🇭🇰 HK 192            hysteria2 cf=-      dl=-      X
+  327/574 🇭🇰 HK 194            hysteria2 cf=-      dl=-      X
+  328/574 🇭🇰 HK 195            hysteria2 cf=-      dl=-      X
+  329/574 🇭🇰 HK 197            hysteria2 cf=-      dl=-      X
+  330/574 🇭🇰 HK 198            hysteria2 cf=-      dl=-      X
+  331/574 🇭🇰 HK 199            hysteria2 cf=-      dl=-      X
+  332/574 🇭🇰 HK 200            hysteria2 cf=-      dl=-      X
+  333/574 🇭🇰 HK 202            hysteria2 cf=-      dl=-      X
+  334/574 🇭🇰 HK 205            hysteria2 cf=-      dl=-      X
+  335/574 🇭🇰 HK 207            hysteria2 cf=-      dl=-      X
+  336/574 🇭🇰 HK 208            hysteria2 cf=-      dl=-      X
+  337/574 🇭🇰 HK 209            hysteria2 cf=-      dl=-      X
+  338/574 🇭🇰 HK 211            hysteria2 cf=-      dl=-      X
+  339/574 🇭🇰 HK 212            hysteria2 cf=-      dl=-      X
+  340/574 🇭🇰 HK 215            hysteria2 cf=-      dl=-      X
+  341/574 🇭🇰 HK 216            hysteria2 cf=-      dl=-      X
+  342/574 🇭🇰 HK 218            hysteria2 cf=-      dl=-      X
+  343/574 🇭🇰 HK 221            hysteria2 cf=-      dl=-      X
+  344/574 🇭🇰 HK 222            hysteria2 cf=-      dl=-      X
+  345/574 🇭🇰 HK 227            hysteria2 cf=-      dl=-      X
+  346/574 🇭🇰 HK 229            hysteria2 cf=-      dl=-      X
+  347/574 🇭🇰 HK 231            hysteria2 cf=-      dl=-      X
+  348/574 🇭🇰 HK 232            hysteria2 cf=-      dl=-      X
+  349/574 🇭🇰 HK 233            hysteria2 cf=-      dl=-      X
+  350/574 🇭🇰 HK 236            hysteria2 cf=-      dl=-      X
+  351/574 🇭🇰 HK 238            hysteria2 cf=-      dl=-      X
+  352/574 🇭🇰 HK 239            hysteria2 cf=-      dl=-      X
+  353/574 🇭🇰 HK 240            hysteria2 cf=-      dl=-      X
+  354/574 🇭🇰 HK 241            hysteria2 cf=-      dl=-      X
+  355/574 🇭🇰 HK 243            hysteria2 cf=-      dl=-      X
+  356/574 🇭🇰 HK 244            hysteria2 cf=-      dl=-      X
+  357/574 🇭🇰 HK 245            hysteria2 cf=-      dl=-      X
+  358/574 🇭🇰 HK 246            hysteria2 cf=-      dl=-      X
+  359/574 🇭🇰 HK 247            hysteria2 cf=-      dl=-      X
+  360/574 🇭🇰 HK 250            hysteria2 cf=-      dl=-      X
+  361/574 🇭🇰 HK 251            hysteria2 cf=-      dl=-      X
+  362/574 🇭🇰 HK 252            hysteria2 cf=-      dl=-      X
+  363/574 🇭🇰 HK 254            hysteria2 cf=-      dl=-      X
+  364/574 🇭🇰 HK 255            hysteria2 cf=-      dl=-      X
+  365/574 🇭🇰 HK 256            hysteria2 cf=-      dl=-      X
+  366/574 🇭🇰 HK 257            hysteria2 cf=-      dl=-      X
+  367/574 🇭🇰 HK 259            hysteria2 cf=-      dl=-      X
+  368/574 🇭🇰 HK 260            hysteria2 cf=-      dl=-      X
+  369/574 🇭🇰 HK 261            hysteria2 cf=-      dl=-      X
+  370/574 🇸🇬 SG 1              hysteria2 cf=-      dl=-      X
+  371/574 🇸🇬 SG 2              hysteria2 cf=-      dl=-      X
+  372/574 🇸🇬 SG 3              hysteria2 cf=-      dl=-      X
+  373/574 🇸🇬 SG 4              hysteria2 cf=-      dl=-      X
+  374/574 🇸🇬 SG 5              hysteria2 cf=-      dl=-      X
+  375/574 🇸🇬 SG 6              hysteria2 cf=-      dl=-      X
+  376/574 🇸🇬 SG 7              hysteria2 cf=-      dl=-      X
+  377/574 🇸🇬 SG 8              hysteria2 cf=-      dl=-      X
+  378/574 🇸🇬 SG 9              hysteria2 cf=-      dl=-      X
+  379/574 🇸🇬 SG 10             hysteria2 cf=-      dl=-      X
+  380/574 🇸🇬 SG 11             hysteria2 cf=-      dl=-      X
+  381/574 🇸🇬 SG 12             hysteria2 cf=-      dl=-      X
+  382/574 🇸🇬 SG 13             hysteria2 cf=-      dl=-      X
+  383/574 🇸🇬 SG 14             hysteria2 cf=-      dl=-      X
+  384/574 🇸🇬 SG 15             hysteria2 cf=-      dl=-      X
+  385/574 🇸🇬 SG 16             hysteria2 cf=-      dl=-      X
+  386/574 🇸🇬 SG 17             hysteria2 cf=-      dl=-      X
+  387/574 🇸🇬 SG 18             hysteria2 cf=-      dl=-      X
+  388/574 🇸🇬 SG 19             hysteria2 cf=-      dl=-      X
+  389/574 🇸🇬 SG 20             hysteria2 cf=-      dl=-      X
+  390/574 🇸🇬 SG 21             hysteria2 cf=-      dl=-      X
+  391/574 🇸🇬 SG 22             hysteria2 cf=-      dl=-      X
+  392/574 🇸🇬 SG 23             hysteria2 cf=-      dl=-      X
+  393/574 🇸🇬 SG 24             hysteria2 cf=-      dl=-      X
+  394/574 🇸🇬 SG 25             hysteria2 cf=-      dl=-      X
+  395/574 🇸🇬 SG 26             hysteria2 cf=-      dl=-      X
+  396/574 🇸🇬 SG 27             hysteria2 cf=-      dl=-      X
+  397/574 🇸🇬 SG 28             hysteria2 cf=-      dl=-      X
+  398/574 🇸🇬 SG 29             hysteria2 cf=-      dl=-      X
+  399/574 🇸🇬 SG 30             hysteria2 cf=-      dl=-      X
+  400/574 🇸🇬 SG 31             hysteria2 cf=-      dl=-      X
+  401/574 🇸🇬 SG 32             hysteria2 cf=-      dl=-      X
+  402/574 🇸🇬 SG 33             hysteria2 cf=-      dl=-      X
+  403/574 🇸🇬 SG 34             hysteria2 cf=-      dl=-      X
+  404/574 🇸🇬 SG 35             hysteria2 cf=-      dl=-      X
+  405/574 🇸🇬 SG 36             hysteria2 cf=-      dl=-      X
+  406/574 🇸🇬 SG 37             hysteria2 cf=-      dl=-      X
+  407/574 🇸🇬 SG 38             hysteria2 cf=-      dl=-      X
+  408/574 🇸🇬 SG 39             hysteria2 cf=-      dl=-      X
+  409/574 🇸🇬 SG 40             hysteria2 cf=-      dl=-      X
+  410/574 🇸🇬 SG 41             hysteria2 cf=-      dl=-      X
+  411/574 🇸🇬 SG 42             hysteria2 cf=-      dl=-      X
+  412/574 🇸🇬 SG 43             hysteria2 cf=-      dl=-      X
+  413/574 🇸🇬 SG 44             hysteria2 cf=-      dl=-      X
+  414/574 🇸🇬 SG 46             hysteria2 cf=-      dl=-      X
+  415/574 🇸🇬 SG 50             hysteria2 cf=-      dl=-      X
+  416/574 🇰🇷 KR 1              hysteria2 cf=-      dl=-      X
+  417/574 🇰🇷 KR 2              hysteria2 cf=-      dl=-      X
+  418/574 🇰🇷 KR 3              hysteria2 cf=-      dl=-      X
+  419/574 🇰🇷 KR 10             hysteria2 cf=-      dl=-      X
+  420/574 🇰🇷 KR 16             hysteria2 cf=-      dl=-      X
+  421/574 🇹🇼 TW 1              hysteria2 cf=-      dl=-      X
+  422/574 🇹🇼 TW 6              hysteria2 cf=-      dl=-      X
+  423/574 🇦🇺 AU 1              hysteria2 cf=-      dl=-      X
+  424/574 PRX11 | @proxystore1 vless   cf=-      dl=-      X
+  425/574 Channel id: @ConfigV vless   cf=-      dl=-      X
+  426/574 @ConfigV2RayNG 🇭🇰    vless   cf=-      dl=-      X
+  427/574 Channel id: @ConfigV vless   cf=-      dl=-      X
+  428/574 🇸🇬 SG | 188.166.220. ss      cf=-      dl=-      X
+  429/574 🏴‍☠️ UN | mohandesss vless   cf=-      dl=-      X
+  430/574 🇻🇳 VN | 221.133.21.1 vless   cf=-      dl=-      X
+  431/574 🇦🇺 AU | 82.24.203.20 vless   cf=-      dl=-      X
+  432/574 🇨🇳 CN | 118.145.128. vless   cf=-      dl=-      X
+  433/574 🇸🇬SG_5|248KB/s|A004- vless   cf=789    dl=54     OK
+  434/574 🇸🇬SG_6|100KB/s|A004- vless   cf=774    dl=51     OK
+  435/574 🇸🇬SG_7|608KB/s|A004- vless   cf=737    dl=50     OK
+  436/574 🇸🇬SG_2|156KB/s|A004- ss      cf=457    dl=62     OK
+  437/574 v2go | 🇯🇵 JP | VLESS vless   cf=312    dl=99     OK
+  438/574 v2go | 🇯🇵 JP | VLESS vless   cf=764    dl=21     OK
+  439/574 v2go | 🇸🇬 SG | VLESS vless   cf=-      dl=-      X
+  440/574 v2go | 🇰🇷 KR | VLESS vless   cf=714    dl=63     OK
+  441/574 v2go | 🇸🇬 SG | VLESS vless   cf=1251   dl=39     OK
+  442/574 v2go | 🇰🇷 KR | VLESS vless   cf=869    dl=72     OK
+  443/574 v2go | 🇹🇼 TW | VLESS vless   cf=594    dl=63     OK
+  444/574 v2go | 🇯🇵 JP | VLESS vless   cf=793    dl=17     OK
+  445/574 v2go | 🇸🇬 SG | VLESS vless   cf=794    dl=34     OK
+  446/574 v2go | 🇮🇳 IN | VLESS vless   cf=615    dl=74     OK
+  447/574 v2go | 🇦🇺 AU | VLESS vless   cf=788    dl=50     OK
+  448/574 v2go | 🇻🇳 VN | VLESS vless   cf=2025   dl=18     OK
+  449/574 v2go | 🇭🇰 HK | VLESS vless   cf=-      dl=-      X
+  450/574 v2go | 🇯🇵 JP | VLESS vless   cf=470    dl=96     OK
+  451/574 [🛜] @Firmfox [96-484 vmess   cf=-      dl=-      X
+  452/574 [🛜] @Firmfox [19-147 vmess   cf=-      dl=-      X
+  453/574 🇸🇬SG-15.235.197.4-84 trojan  cf=-      dl=-      X
+  454/574                      vmess   cf=-      dl=-      X
+  455/574                      vmess   cf=-      dl=-      X
+  456/574                      vmess   cf=-      dl=-      X
+  457/574                      vmess   cf=-      dl=-      X
+  458/574 🇦🇺AU-103.224.212.216 trojan  cf=-      dl=-      X
+  459/574                      vmess   cf=-      dl=-      X
+  460/574                      vmess   cf=-      dl=-      X
+  461/574                      vmess   cf=-      dl=-      X
+  462/574 🇦🇺AU-103.224.212.216 trojan  cf=-      dl=-      X
+  463/574 🇸🇬SG-51.79.161.232-7 ss      cf=-      dl=-      X
+  464/574 🇦🇺AU-45.79.238.129-7 ss      cf=-      dl=-      X
+  465/574 🇸🇬SG-3.0.148.195-342 ss      cf=-      dl=-      X
+  466/574 🇸🇬SG-54.254.129.246- ss      cf=-      dl=-      X
+  467/574 🇯🇵JP-153.125.148.41- trojan  cf=-      dl=-      X
+  468/574 🇸🇬SG-43.160.197.160- trojan  cf=-      dl=-      X
+  469/574 🇦🇺AU-162.4.84.241-53 trojan  cf=-      dl=-      X
+  470/574 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
+  471/574 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
+  472/574 🇮🇳IN-152.67.160.174- trojan  cf=-      dl=-      X
+  473/574 🇦🇺AU-103.224.212.210 trojan  cf=-      dl=-      X
+  474/574 🇰🇷KR-144.24.72.126-3 trojan  cf=-      dl=-      X
+  475/574 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
+  476/574 🏁RELAY-172.67.215.25 trojan  cf=-      dl=-      X
+  477/574 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
+  478/574 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
+  479/574 🏁RELAY-104.21.91.112 trojan  cf=-      dl=-      X
+  480/574 🇩🇪DE-157.90.33.74-62 trojan  cf=-      dl=-      X
+  481/574 🇰🇷KR-221.155.202.236 trojan  cf=-      dl=-      X
+  482/574 🇰🇷KR-221.155.195.131 trojan  cf=-      dl=-      X
+  483/574 🇰🇷KR-221.155.195.131 trojan  cf=-      dl=-      X
+  484/574 🇹🇼TW-60.250.80.31-37 trojan  cf=-      dl=-      X
+  485/574 🇹🇼TW-60.250.80.130-3 trojan  cf=-      dl=-      X
+  486/574 🇹🇼TW-220.128.128.151 trojan  cf=-      dl=-      X
+  487/574 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
+  488/574 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
+  489/574 🇹🇼TW-60.250.80.130-3 trojan  cf=-      dl=-      X
+  490/574 🇹🇼TW-60.250.80.31-00 trojan  cf=-      dl=-      X
+  491/574 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
+  492/574 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
+  493/574 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
+  494/574 🇹🇼TW-220.128.135.193 trojan  cf=-      dl=-      X
+  495/574 🇹🇼TW-60.250.152.229- trojan  cf=-      dl=-      X
+  496/574 🇯🇵JP-152.175.38.59-3 trojan  cf=-      dl=-      X
+  497/574 🇯🇵JP-152.175.38.171- trojan  cf=-      dl=-      X
+  498/574 🇯🇵JP-152.175.38.179- trojan  cf=-      dl=-      X
+  499/574 🇯🇵JP-152.175.38.29-3 trojan  cf=-      dl=-      X
+  500/574 🇯🇵JP-152.175.38.67-3 trojan  cf=-      dl=-      X
+  501/574 🇯🇵JP-152.175.38.196- trojan  cf=-      dl=-      X
+  502/574 🇯🇵JP-152.175.38.197- trojan  cf=-      dl=-      X
+  503/574 🇯🇵JP-152.175.38.59-3 trojan  cf=-      dl=-      X
+  504/574 🇭🇰HK-119.246.1.143-1 trojan  cf=-      dl=-      X
+  505/574 🇸🇬SG-91.243.81.248-5 trojan  cf=-      dl=-      X
+  506/574 🇯🇵JP-18.179.31.199-5 trojan  cf=-      dl=-      X
+  507/574 🇭🇰HK-219.76.13.181-7 trojan  cf=-      dl=-      X
+  508/574 🇸🇬SG-172.104.51.247- trojan  cf=-      dl=-      X
+  509/574 🇭🇰HK-20.187.85.198-5 trojan  cf=-      dl=-      X
+  510/574 🇸🇬SG-103.25.202.114- trojan  cf=-      dl=-      X
+  511/574 🇭🇰HK-104.253.175.99- trojan  cf=-      dl=-      X
+  512/574 🇯🇵JP-108.160.132.178 trojan  cf=-      dl=-      X
+  513/574 🇰🇷KR-118.218.10.159- trojan  cf=-      dl=-      X
+  514/574 🇯🇵JP-124.156.208.160 trojan  cf=-      dl=-      X
+  515/574 🇰🇷KR-132.226.23.185- trojan  cf=-      dl=-      X
+  516/574 🇯🇵JP-133.18.140.38-0 trojan  cf=-      dl=-      X
+  517/574 🇸🇬SG-139.162.62.195- trojan  cf=-      dl=-      X
+  518/574 🇰🇷KR-146.56.187.1-10 trojan  cf=-      dl=-      X
+  519/574 🇯🇵JP-149.28.21.106-0 trojan  cf=-      dl=-      X
+  520/574 🇯🇵JP-150.230.212.247 trojan  cf=-      dl=-      X
+  521/574 🇰🇷KR-150.230.249.88- trojan  cf=-      dl=-      X
+  522/574 🇯🇵JP-156.246.91.9-08 trojan  cf=-      dl=-      X
+  523/574 🇰🇷KR-158.180.71.69-0 trojan  cf=-      dl=-      X
+  524/574 🇰🇷KR-158.247.199.106 trojan  cf=-      dl=-      X
+  525/574 🇸🇬SG-159.223.41.212- trojan  cf=-      dl=-      X
+  526/574 🇸🇬SG-161.118.213.45- trojan  cf=-      dl=-      X
+  527/574 🇯🇵JP-168.138.212.80- trojan  cf=-      dl=-      X
+  528/574 🇸🇬SG-168.144.109.68- trojan  cf=-      dl=-      X
+  529/574 🇸🇬SG-168.144.96.147- trojan  cf=-      dl=-      X
+  530/574 🇯🇵JP-172.104.120.92- trojan  cf=-      dl=-      X
+  531/574 🇯🇵JP-172.104.80.248- trojan  cf=-      dl=-      X
+  532/574 🇯🇵JP-172.104.81.253- trojan  cf=-      dl=-      X
+  533/574 🇯🇵JP-172.104.86.229- trojan  cf=-      dl=-      X
+  534/574 🇯🇵JP-172.237.13.221- trojan  cf=-      dl=-      X
+  535/574 🇭🇰HK-216.236.38.234- trojan  cf=-      dl=-      X
+  536/574 🇸🇬SG-43.169.19.179-0 trojan  cf=-      dl=-      X
+  537/574 🇭🇰HK-45.38.60.139-10 trojan  cf=-      dl=-      X
+  538/574 🇰🇷KR-54.180.151.15-1 trojan  cf=-      dl=-      X
+  539/574 🇰🇷KR-64.110.70.64-09 trojan  cf=-      dl=-      X
+  540/574 🇭🇰HK-83.229.121.78-5 trojan  cf=-      dl=-      X
+  541/574 🇯🇵JP-96.126.130.217- trojan  cf=-      dl=-      X
+  542/574 🇮🇩ID-103.226.139.201 trojan  cf=-      dl=-      X
+  543/574 🇸🇬SG-18.140.67.76-61 trojan  cf=-      dl=-      X
+  544/574 🇰🇷KR-3.34.6.217-4691 trojan  cf=-      dl=-      X
+  545/574                      vmess   cf=-      dl=-      X
+  546/574                      vmess   cf=-      dl=-      X
+  547/574                      vmess   cf=-      dl=-      X
+  548/574                      vmess   cf=-      dl=-      X
+  549/574                      vmess   cf=-      dl=-      X
+  550/574                      vmess   cf=-      dl=-      X
+  551/574                      vmess   cf=-      dl=-      X
+  552/574 🇸🇬 Singapore Singapo vless   cf=-      dl=-      X
+  553/574 canfingV2rayNG-286   vless   cf=-      dl=-      X
+  554/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  555/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  556/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  557/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  558/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  559/574 RN2_KR1@QiangLieTuiJ vless   cf=-      dl=-      X
+  560/574 [freeSub#021] D🔴🇹🇭ho socks5  cf=1296   dl=43     OK
+  561/574 [zhuhaiuk#023] JP -  socks5  cf=714    dl=30     OK
+  562/574 [zhuhaiuk#024] JP -  socks5  cf=804    dl=63     OK
+  563/574 [zhuhaiuk#026] KR -  trojan  cf=-      dl=-      X
+  564/574 [ermaozi#035] 🇭🇰2348 hysteria2 cf=-      dl=-      X
+  565/574 [ermaozi#036] 🇭🇰2349 hysteria2 cf=-      dl=-      X
+  566/574 [ermaozi#045] 🇯🇵[www vless   cf=-      dl=-      X
+  567/574 [ermaozi#049] 🇭🇰[www ss      cf=-      dl=-      X
+  568/574 [ermaozi#053] 🇸🇬[www ss      cf=-      dl=-      X
+  569/574 [ermaozi#081] 🇯🇵JP_1 socks5  cf=820    dl=65     OK
+  570/574 [ermaozi#090] 🇰🇷 韩国  hysteria2 cf=-      dl=-      X
+  571/574 [Eternity#056] 🇸🇬SG- ss      cf=451    dl=59     OK
+  572/574 [Eternity#073] 🇰🇷KR- ss      cf=-      dl=-      X
+  573/574 [Eternity#075] 🇰🇷KR- ss      cf=-      dl=-      X
+  574/574 [Eternity#079] MO-45 trojan  cf=-      dl=-      X
 名字已按真实地区纠正
-写入 fail.xyz：422 条（测试失败）
-写入 report.html（128 条，可用 128）
-写入 0070077.xyz：128 条
+写入 fail.xyz：419 条（测试失败）
+写入 report.html（132 条，可用 132）
+写入 0070077.xyz：132 条
